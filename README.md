@@ -19,7 +19,7 @@
 ```
   1. Fully understand/comprehend the code I write. (getting closer)
 
-  2. Learn JS and Python. (not completed)
+  2. Learn JS and Python. (mostly completed)
 
   3. Run a successful tech YouTube Channel (getting there i hope)
 
